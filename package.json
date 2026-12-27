@@ -1,0 +1,35 @@
+{
+  "name": "pixelguard-ai",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "node --experimental-strip-types --import ./tests/loader.mjs --test tests/*.test.ts",
+    "diagnose:flux": "node --env-file=.env.local --experimental-strip-types --import ./tests/loader.mjs scripts/diagnose-flux.ts",
+    "test:flux": "node --env-file=.env.local --experimental-strip-types --import ./tests/loader.mjs scripts/test-flux.ts",
+    "test:gemma": "node --env-file=.env.local --experimental-strip-types --import ./tests/loader.mjs scripts/test-gemma.ts",
+    "test:llama": "node --env-file=.env.local --experimental-strip-types --import ./tests/loader.mjs scripts/test-llama.ts",
+    "test:flux-4b": "node --env-file-if-exists=.env.local --experimental-strip-types --import ./tests/loader.mjs scripts/test-flux-4b.ts",
+    "test:flux-4b:inspect": "node --env-file-if-exists=.env.local --experimental-strip-types --import ./tests/loader.mjs scripts/test-flux-4b.ts --inspect",
+    "test:flux-4b:edit": "node --env-file-if-exists=.env.local --experimental-strip-types --import ./tests/loader.mjs scripts/test-flux-4b.ts --edit"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^6.0.0",
+    "@fontsource-variable/sora": "^6.0.0",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "lucide-react": "^1.96.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2"
+  },
+  "engines": {
+    "node": ">=22.15"
+  }
+}
